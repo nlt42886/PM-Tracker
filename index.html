@@ -312,11 +312,6 @@
       <div>Built by <span style="color:var(--text);">Nick Terry</span></div>
       <div style="margin-top:10px;">Questions or comments? <a href="/cdn-cgi/l/email-protection#b1fff0fde5c3dec4d3ddd4c2d9dedec5d8dfd6f1d6dcd0d8dd9fd2dedc" style="color:var(--orange);text-decoration:none;"><span class="__cf_email__" data-cfemail="91dfd0ddc5e3fee4f3fdf4e2f9fefee5f8fff6d1f6fcf0f8fdbff2fefc">[email&#160;protected]</span></a></div>
       <div style="margin-top:12px;display:flex;flex-direction:column;gap:8px;">
-        <button onclick="checkForUpdate()" style="width:100%;background:var(--blue);color:#fff;border:none;font-family:var(--font-display);font-weight:700;font-size:1rem;letter-spacing:1px;padding:10px;cursor:pointer;">↻ CHECK FOR UPDATE</button>
-        <button onclick="location.reload(true)" style="width:100%;background:var(--surface2);color:var(--text);border:1px solid var(--border);font-family:var(--font-display);font-weight:700;font-size:1rem;letter-spacing:1px;padding:10px;cursor:pointer;">📱 RELOAD APP (iPhone)</button>
-        <div style="font-family:var(--font-mono);font-size:0.78rem;color:var(--text-dim);line-height:1.6;padding:8px;background:var(--surface2);border:1px solid var(--border);">
-          <span style="color:var(--text);">iPhone tip:</span> If the reload button doesn't work, close the app completely by swiping it away in the app switcher, then reopen it.
-        </div>
         <button onclick="shareApp()" style="width:100%;background:var(--surface2);color:var(--text);border:1px solid var(--border);font-family:var(--font-display);font-weight:700;font-size:1rem;letter-spacing:1px;padding:10px;cursor:pointer;">🔗 COPY APP LINK</button>
       </div>
     </div>
@@ -2046,7 +2041,7 @@ function shareApp() {
 // The app compares its own code with the copy on the website. If the website has
 // a newer version it updates by itself when the app is opened or switched back to,
 // or shows the orange bar if someone is in the middle of using it.
-const APP_VERSION = '2026-11-14.1'; // bumped with each release
+const APP_VERSION = '2026-12-06.1'; // bumped with each release
 let _updateReady = false, _updateChecking = false;
 function anyEditorOpen() {
   const open = id => { const el = document.getElementById(id); if (!el) return false; return el.classList.contains('open') || el.style.display === 'flex' || el.style.display === 'block'; };
